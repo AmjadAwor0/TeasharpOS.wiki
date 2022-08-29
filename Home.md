@@ -1,2 +1,2 @@
-# Welcome to the **TeasharpOS** wiki!
-## Coming soon
+Welcome to the **TeasharpOS** wiki!
+Coming soon
